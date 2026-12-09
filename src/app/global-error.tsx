@@ -10,7 +10,7 @@ function getDescription({}: ErrorMetadataUtilityInput = {}) {
 }
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return "Error • daisy";
+  return "Error • Tasks";
 }
 
 export default function GlobalError({ reset }: ErrorInput) {

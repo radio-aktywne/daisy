@@ -4,5 +4,6 @@ type ListTasksOutput = ORPCOutputs["core"]["listTasks"];
 
 export type TaskItemInput = {
   id: ListTasksOutput[keyof ListTasksOutput][number];
+  selected?: boolean;
   status: keyof ListTasksOutput;
 };

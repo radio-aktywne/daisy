@@ -1,25 +1,27 @@
-import { Text } from "@mantine/core";
+import { Anchor, Table } from "@mantine/core";
 
 import type { TaskItemInput } from "./types";
 
-export function TaskItem({ id, status }: TaskItemInput) {
+import { LocalizedLink } from "../../../../../../isomorphic/routing/components/localized-link";
+import { StatusLabel } from "../status-label";
+
+export function TaskItem({ id, selected, status }: TaskItemInput) {
   return (
-    <Text
-      c={
-        {
-          cancelled: "ra-yellow",
-          completed: "ra-green",
-          failed: "ra-red",
-          queued: "dark.1",
-          running: "ra-blue",
-          sleeping: "dark.3",
-          waiting: "dark.2",
-        }[status]
-      }
-      fw="bold"
-      size="xs"
-    >
-      {id}
-    </Text>
+    <Table.Tr mod={{ selected: selected }}>
+      <Table.Td>
+        <Anchor
+          component={LocalizedLink}
+          ff="monospace"
+          href={`/tasks/${id}`}
+          inherit={true}
+          lineClamp={1}
+        >
+          {id}
+        </Anchor>
+      </Table.Td>
+      <Table.Td>
+        <StatusLabel status={status} />
+      </Table.Td>
+    </Table.Tr>
   );
 }

@@ -2,7 +2,8 @@
 
 import { msg } from "@lingui/core/macro";
 import { CodeHighlight } from "@mantine/code-highlight";
-import { Button, Stack, Title } from "@mantine/core";
+import { Button } from "@mantine/core";
+import { Panel } from "@radio-aktywne/ui";
 import { useMutation, useSuspenseQuery } from "@tanstack/react-query";
 import { notFound } from "next/navigation";
 import { useCallback } from "react";
@@ -46,7 +47,7 @@ export function TaskWidget({ id }: TaskWidgetInput) {
       await cancelTaskMutation.mutateAsync({ id: id });
     } catch {
       notifications.error({
-        message: msg({ message: "Failed to cancel task" }),
+        message: msg({ message: "An unexpected error occurred" }),
       });
       return;
     }
@@ -61,26 +62,41 @@ export function TaskWidget({ id }: TaskWidgetInput) {
 
   const task = getTaskQuery.data;
 
+  const status = localization.localize(
+    {
+      cancelled: msg({ message: "Cancelled" }),
+      completed: msg({ message: "Completed" }),
+      failed: msg({ message: "Failed" }),
+      queued: msg({ message: "Queued" }),
+      running: msg({ message: "Running" }),
+      sleeping: msg({ message: "Sleeping" }),
+      waiting: msg({ message: "Waiting" }),
+    }[task.status],
+  );
+
   return (
-    <Stack h="100%" w="100%">
-      <Title ta="center">
-        {localization.localize(msg({ message: "Task Details" }))}
-      </Title>
+    <Panel
+      actions={
+        ["running", "waiting"].includes(task.status) && (
+          <Button
+            loading={cancelTaskMutation.isPending}
+            onClick={handleCancel}
+            variant="outline"
+          >
+            {localization.localize(msg({ message: "Cancel" }))}
+          </Button>
+        )
+      }
+      color="ra-green"
+      title={localization.localize(msg({ message: `Details · ${status}` }))}
+    >
       <CodeHighlight
-        classNames={{ code: classes.code, codeHighlight: classes.highlight }}
+        classNames={{ codeHighlight: classes.highlight }}
         code={JSON.stringify(task, null, 2)}
         language="json"
+        m="md"
         withCopyButton={false}
       />
-      <Button
-        disabled={!["running", "waiting"].includes(task.status)}
-        loading={cancelTaskMutation.isPending}
-        mt="auto"
-        onClick={handleCancel}
-        style={{ flexShrink: 0 }}
-      >
-        {localization.localize(msg({ message: "Cancel" }))}
-      </Button>
-    </Stack>
+    </Panel>
   );
 }

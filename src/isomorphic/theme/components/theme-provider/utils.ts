@@ -6,9 +6,7 @@ import type {
 
 import { createShikiAdapter } from "@mantine/code-highlight";
 import shikiJsonLanguage from "@shikijs/langs/json";
-import shikiGithubDarkDefaultTheme from "@shikijs/themes/github-dark-default";
-import shikiGithubLightDefaultTheme from "@shikijs/themes/github-light-default";
-import { createHighlighterCore } from "shiki/core";
+import { createCssVariablesTheme, createHighlighterCore } from "shiki/core";
 import { createJavaScriptRegexEngine } from "shiki/engine/javascript";
 
 export class ForceColorSchemeManager implements MantineColorSchemeManager {
@@ -40,29 +38,17 @@ export class ShikiCodeHighlightAdapter<
 > implements CodeHighlightAdapter {
   protected readonly adapter: CodeHighlightAdapter;
 
-  constructor(protected readonly colorScheme: MantineColorScheme) {
+  constructor() {
+    const theme = createCssVariablesTheme();
+
     this.adapter = createShikiAdapter(
       async () =>
         await createHighlighterCore({
           engine: createJavaScriptRegexEngine(),
           langs: [shikiJsonLanguage],
-          themes: [
-            ...(colorScheme === "dark" || colorScheme === "auto"
-              ? [shikiGithubDarkDefaultTheme]
-              : []),
-            ...(colorScheme === "light" || colorScheme === "auto"
-              ? [shikiGithubLightDefaultTheme]
-              : []),
-          ],
+          themes: [theme],
         }),
-      {
-        forceColorScheme:
-          colorScheme === "dark"
-            ? shikiGithubDarkDefaultTheme.name
-            : colorScheme === "light"
-              ? shikiGithubLightDefaultTheme.name
-              : undefined,
-      },
+      { forceColorScheme: theme.name },
     );
   }
 
