@@ -1,0 +1,1 @@
+export type TasksHeaderWidgetInput = object;
