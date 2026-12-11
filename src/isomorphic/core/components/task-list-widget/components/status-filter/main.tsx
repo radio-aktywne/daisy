@@ -3,7 +3,7 @@ import { MultiSelect, Pill } from "@mantine/core";
 
 import type { StatusFilterInput } from "./types";
 
-import { useLocalization } from "../../../../../../isomorphic/localization/hooks/use-localization";
+import { useLocalization } from "../../../../../localization/hooks/use-localization";
 import { StatusLabel } from "../status-label";
 import { constants } from "./constants";
 

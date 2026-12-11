@@ -2,7 +2,7 @@ import { Anchor, Table } from "@mantine/core";
 
 import type { TaskItemInput } from "./types";
 
-import { LocalizedLink } from "../../../../../../isomorphic/routing/components/localized-link";
+import { LocalizedLink } from "../../../../../routing/components/localized-link";
 import { StatusLabel } from "../status-label";
 
 export function TaskItem({ id, selected, status }: TaskItemInput) {

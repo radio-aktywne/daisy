@@ -37,14 +37,14 @@ msgstr "Konto"
 msgid "All apps"
 msgstr "Wszystkie aplikacje"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:39
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:39
 msgid "All statuses"
 msgstr "Wszystkie statusy"
 
-#: src/client/core/components/task-widget/main.tsx:50
-#: src/client/core/components/tasks-header-widget/main.tsx:36
 #: src/client/example/components/example-widget/main.tsx:51
 #: src/isomorphic/core/components/generic/error-widget/main.tsx:24
+#: src/isomorphic/core/components/task-widget/main.tsx:50
+#: src/isomorphic/core/components/tasks-header-widget/main.tsx:36
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
@@ -52,23 +52,23 @@ msgstr "Wystąpił nieoczekiwany błąd"
 msgid "Broadcast scheduling app 📅"
 msgstr "Broadcast scheduling app 📅"
 
-#: src/client/core/components/task-widget/main.tsx:86
+#: src/isomorphic/core/components/task-widget/main.tsx:86
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:19
-#: src/client/core/components/task-list-widget/components/status-label/main.tsx:37
-#: src/client/core/components/task-widget/main.tsx:67
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:19
+#: src/isomorphic/core/components/task-list-widget/components/status-label/main.tsx:37
+#: src/isomorphic/core/components/task-widget/main.tsx:67
 msgid "Cancelled"
 msgstr "Anulowane"
 
-#: src/client/core/components/tasks-header-widget/main.tsx:56
+#: src/isomorphic/core/components/tasks-header-widget/main.tsx:56
 msgid "Clean finished"
 msgstr "Wyczyść zakończone"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:20
-#: src/client/core/components/task-list-widget/components/status-label/main.tsx:38
-#: src/client/core/components/task-widget/main.tsx:68
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:20
+#: src/isomorphic/core/components/task-list-widget/components/status-label/main.tsx:38
+#: src/isomorphic/core/components/task-widget/main.tsx:68
 msgid "Completed"
 msgstr "Zakończone"
 
@@ -76,7 +76,7 @@ msgstr "Zakończone"
 msgid "Details"
 msgstr "Szczegóły"
 
-#: src/client/core/components/task-widget/main.tsx:91
+#: src/isomorphic/core/components/task-widget/main.tsx:91
 msgid "Details · {status}"
 msgstr "Szczegóły · {status}"
 
@@ -112,9 +112,9 @@ msgstr "Błąd 404"
 msgid "Example"
 msgstr "Przykład"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:21
-#: src/client/core/components/task-list-widget/components/status-label/main.tsx:39
-#: src/client/core/components/task-widget/main.tsx:69
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:21
+#: src/isomorphic/core/components/task-list-widget/components/status-label/main.tsx:39
+#: src/isomorphic/core/components/task-widget/main.tsx:69
 msgid "Failed"
 msgstr "Nieudane"
 
@@ -130,7 +130,7 @@ msgstr "Formularz"
 msgid "Home page"
 msgstr "Strona główna"
 
-#: src/client/core/components/task-list-widget/main.tsx:74
+#: src/isomorphic/core/components/task-list-widget/main.tsx:74
 msgid "Identifier"
 msgstr "Identyfikator"
 
@@ -147,11 +147,11 @@ msgstr "Wyloguj się"
 msgid "No task selected"
 msgstr "Nie wybrano operacji"
 
-#: src/client/core/components/task-list-widget/main.tsx:67
+#: src/isomorphic/core/components/task-list-widget/main.tsx:67
 msgid "No tasks"
 msgstr "Brak operacji"
 
-#: src/client/core/components/task-list-widget/main.tsx:63
+#: src/isomorphic/core/components/task-list-widget/main.tsx:63
 msgid "No tasks match the filters"
 msgstr "Żadna operacja nie pasuje do filtrów"
 
@@ -164,9 +164,9 @@ msgstr "Nie znaleziono • Operacje"
 msgid "Page not found"
 msgstr "Nie znaleziono strony"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:22
-#: src/client/core/components/task-list-widget/components/status-label/main.tsx:40
-#: src/client/core/components/task-widget/main.tsx:70
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:22
+#: src/isomorphic/core/components/task-list-widget/components/status-label/main.tsx:40
+#: src/isomorphic/core/components/task-widget/main.tsx:70
 msgid "Queued"
 msgstr "Zakolejkowane"
 
@@ -174,9 +174,9 @@ msgstr "Zakolejkowane"
 msgid "Retry"
 msgstr "Spróbuj ponownie"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:23
-#: src/client/core/components/task-list-widget/components/status-label/main.tsx:41
-#: src/client/core/components/task-widget/main.tsx:71
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:23
+#: src/isomorphic/core/components/task-list-widget/components/status-label/main.tsx:41
+#: src/isomorphic/core/components/task-widget/main.tsx:71
 msgid "Running"
 msgstr "Wykonywane"
 
@@ -184,9 +184,9 @@ msgstr "Wykonywane"
 msgid "Select a task from the list"
 msgstr "Wybierz operację z listy"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:24
-#: src/client/core/components/task-list-widget/components/status-label/main.tsx:42
-#: src/client/core/components/task-widget/main.tsx:72
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:24
+#: src/isomorphic/core/components/task-list-widget/components/status-label/main.tsx:42
+#: src/isomorphic/core/components/task-widget/main.tsx:72
 msgid "Sleeping"
 msgstr "Uśpione"
 
@@ -194,7 +194,7 @@ msgstr "Uśpione"
 msgid "Something went wrong"
 msgstr "Coś poszło nie tak"
 
-#: src/client/core/components/task-list-widget/main.tsx:77
+#: src/isomorphic/core/components/task-list-widget/main.tsx:77
 msgid "Status"
 msgstr "Status"
 
@@ -202,7 +202,7 @@ msgstr "Status"
 msgid "Submit"
 msgstr "Wyślij"
 
-#: src/client/core/components/task-widget/main.tsx:55
+#: src/isomorphic/core/components/task-widget/main.tsx:55
 msgid "Task cancelled"
 msgstr "Anulowano operację"
 
@@ -216,11 +216,11 @@ msgstr "Nie znaleziono operacji • Operacje"
 
 #: src/app/(root)/(main)/tasks/page.tsx:21
 #: src/app/(root)/layout.tsx:45
-#: src/client/core/components/tasks-header-widget/main.tsx:59
+#: src/isomorphic/core/components/tasks-header-widget/main.tsx:59
 msgid "Tasks"
 msgstr "Operacje"
 
-#: src/client/core/components/task-list-widget/main.tsx:50
+#: src/isomorphic/core/components/task-list-widget/main.tsx:50
 msgid "Tasks · {count}"
 msgstr "Operacje · {count}"
 
@@ -228,9 +228,9 @@ msgstr "Operacje · {count}"
 msgid "This page doesn't exist"
 msgstr "Ta strona nie istnieje"
 
-#: src/client/core/components/task-list-widget/components/status-filter/main.tsx:25
-#: src/client/core/components/task-list-widget/components/status-label/main.tsx:43
-#: src/client/core/components/task-widget/main.tsx:73
+#: src/isomorphic/core/components/task-list-widget/components/status-filter/main.tsx:25
+#: src/isomorphic/core/components/task-list-widget/components/status-label/main.tsx:43
+#: src/isomorphic/core/components/task-widget/main.tsx:73
 msgid "Waiting"
 msgstr "Oczekujące"
 

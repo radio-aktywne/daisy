@@ -12,8 +12,8 @@ import { useCallback, useState } from "react";
 import type { StatusFilterStatus } from "./components/status-filter";
 import type { TaskListWidgetInput } from "./types";
 
-import { useLocalization } from "../../../../isomorphic/localization/hooks/use-localization";
-import { orpcClientSideQueryClient } from "../../../orpc/vars/clients";
+import { orpcClientSideQueryClient } from "../../../../client/orpc/vars/clients";
+import { useLocalization } from "../../../localization/hooks/use-localization";
 import { StatusFilter } from "./components/status-filter";
 import { TaskItem } from "./components/task-item";
 

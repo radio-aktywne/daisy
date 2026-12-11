@@ -4,9 +4,9 @@ import { forbidden, notFound } from "next/navigation";
 import type { PageViewInput } from "../../../../types";
 import type { Schemas } from "./schemas";
 
-import { TaskWidget } from "../../../../../client/core/components/task-widget";
-import { TasksHeaderWidget } from "../../../../../client/core/components/tasks-header-widget";
 import { isOrpcDefinedError } from "../../../../../common/orpc/lib/is-orpc-defined-error";
+import { TaskWidget } from "../../../../../isomorphic/core/components/task-widget";
+import { TasksHeaderWidget } from "../../../../../isomorphic/core/components/tasks-header-widget";
 import { orpcServerSideQueryClient } from "../../../../../server/orpc/vars/clients";
 import { getQueryClient } from "../../../../../server/query/lib/get-query-client";
 

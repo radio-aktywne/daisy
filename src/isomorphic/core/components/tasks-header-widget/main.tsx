@@ -8,9 +8,9 @@ import { useCallback } from "react";
 
 import type { TasksHeaderWidgetInput } from "./types";
 
-import { useLocalization } from "../../../../isomorphic/localization/hooks/use-localization";
-import { useNotifications } from "../../../../isomorphic/notifications/hooks/use-notifications";
-import { orpcClientSideQueryClient } from "../../../orpc/vars/clients";
+import { orpcClientSideQueryClient } from "../../../../client/orpc/vars/clients";
+import { useLocalization } from "../../../localization/hooks/use-localization";
+import { useNotifications } from "../../../notifications/hooks/use-notifications";
 
 export function TasksHeaderWidget({}: TasksHeaderWidgetInput) {
   const { localization } = useLocalization();

@@ -5,10 +5,10 @@ import type { LayoutViewInput } from "../../types";
 import type { Schemas } from "./schemas";
 import type { Keys } from "./types";
 
-import { TaskListWidget } from "../../../client/core/components/task-list-widget";
 import { LoadingWidget } from "../../../common/core/components/generic/loading-widget";
 import { MainLayout } from "../../../common/core/components/generic/main-layout";
 import { Page } from "../../../common/core/components/generic/page";
+import { TaskListWidget } from "../../../isomorphic/core/components/task-list-widget";
 import { orpcServerSideQueryClient } from "../../../server/orpc/vars/clients";
 import { getQueryClient } from "../../../server/query/lib/get-query-client";
 
