@@ -10,10 +10,10 @@ import { useCallback } from "react";
 
 import type { TaskWidgetInput } from "./types";
 
+import { orpcClientSideQueryClient } from "../../../../client/orpc/vars/clients";
 import { isOrpcDefinedError } from "../../../../common/orpc/lib/is-orpc-defined-error";
-import { useLocalization } from "../../../../isomorphic/localization/hooks/use-localization";
-import { useNotifications } from "../../../../isomorphic/notifications/hooks/use-notifications";
-import { orpcClientSideQueryClient } from "../../../orpc/vars/clients";
+import { useLocalization } from "../../../localization/hooks/use-localization";
+import { useNotifications } from "../../../notifications/hooks/use-notifications";
 import classes from "./styles.module.css";
 
 export function TaskWidget({ id }: TaskWidgetInput) {

@@ -9,7 +9,7 @@ import {
 
 import type { StatusLabelInput } from "./types";
 
-import { useLocalization } from "../../../../../../isomorphic/localization/hooks/use-localization";
+import { useLocalization } from "../../../../../localization/hooks/use-localization";
 
 export function StatusLabel({ status }: StatusLabelInput) {
   const { localization } = useLocalization();
