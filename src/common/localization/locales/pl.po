@@ -48,7 +48,7 @@ msgstr "Wszystkie statusy"
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
-#: src/app/(root)/layout.tsx:39
+#: src/app/(root)/layout.tsx:38
 msgid "Broadcast scheduling app 📅"
 msgstr "Broadcast scheduling app 📅"
 
@@ -80,7 +80,7 @@ msgstr "Szczegóły"
 msgid "Details · {status}"
 msgstr "Szczegóły · {status}"
 
-#: src/app/(root)/(main)/tasks/[id]/page.tsx:21
+#: src/app/(root)/(main)/tasks/[id]/page.tsx:20
 msgid "Details • Tasks"
 msgstr "Szczegóły • Operacje"
 
@@ -214,8 +214,8 @@ msgstr "Nie znaleziono operacji"
 msgid "Task not found • Tasks"
 msgstr "Nie znaleziono operacji • Operacje"
 
-#: src/app/(root)/(main)/tasks/page.tsx:21
-#: src/app/(root)/layout.tsx:45
+#: src/app/(root)/(main)/tasks/page.tsx:20
+#: src/app/(root)/layout.tsx:44
 #: src/isomorphic/core/components/tasks-header-widget/main.tsx:59
 msgid "Tasks"
 msgstr "Operacje"

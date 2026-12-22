@@ -48,7 +48,7 @@ msgstr "All statuses"
 msgid "An unexpected error occurred"
 msgstr "An unexpected error occurred"
 
-#: src/app/(root)/layout.tsx:39
+#: src/app/(root)/layout.tsx:38
 msgid "Broadcast scheduling app 📅"
 msgstr "Broadcast scheduling app 📅"
 
@@ -80,7 +80,7 @@ msgstr "Details"
 msgid "Details · {status}"
 msgstr "Details · {status}"
 
-#: src/app/(root)/(main)/tasks/[id]/page.tsx:21
+#: src/app/(root)/(main)/tasks/[id]/page.tsx:20
 msgid "Details • Tasks"
 msgstr "Details • Tasks"
 
@@ -214,8 +214,8 @@ msgstr "Task not found"
 msgid "Task not found • Tasks"
 msgstr "Task not found • Tasks"
 
-#: src/app/(root)/(main)/tasks/page.tsx:21
-#: src/app/(root)/layout.tsx:45
+#: src/app/(root)/(main)/tasks/page.tsx:20
+#: src/app/(root)/layout.tsx:44
 #: src/isomorphic/core/components/tasks-header-widget/main.tsx:59
 msgid "Tasks"
 msgstr "Tasks"
